@@ -3,6 +3,7 @@ Chromely is a lightweight framework that is designed to be configurable, extenda
 The following features are used to achieve these objectives.
 
 * [Configuration](Configuration)
+* [Sub-Process](Sub-Process)
 * [Restful Resources](Restful-Resources)
 * [Custom Local Resource Handling](Custom-Local-Resource-Handling)
 * [Custom Scheme Handling](Custom-Scheme-Handling)
