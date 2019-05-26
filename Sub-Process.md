@@ -10,6 +10,9 @@ The sub-process projects can be used for:
 ### On Windows
 All CefGlue Windows applications can use a default sub-process. To use the the default sub-process on Windows nothing needs configured.
 
+A typical sub-process Windows app will look like:
+![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/subprocess.png)
+
 ### On Linux 
 For Linux applications, the developer needs to publish and configure a sub-process executable using the [Chromely.CefGlue.Linux.Subprocess](https://github.com/chromelyapps/Chromely/tree/master/src/Subprocesses/Chromely.CefGlue.Linux.Subprocess) project and configures it as described below.
 
