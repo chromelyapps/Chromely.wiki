@@ -3,6 +3,7 @@
 ##### Table of Contents  
 [ConverseTek](#conversetek)  
 [Single Executable File](#singleexecutablefile)  
+[GitState](#gitstate)  
 
 <a name="conversetek"/>
 
@@ -22,3 +23,14 @@ How to build  small Chromely "single executable" that downloads "Cef" and "CefSh
 [Chromely Small Single Executable](https://github.com/pkudrel/ChromelySmallSingleExecutable). [**Cef binaries downloads on first app launch.**]
 
 **Thanks to [@pkudrel](https://github.com/pkudrel) for sharing this.**
+
+<a name="gitstate"/>
+
+## GitState
+State display for folders of git repositories.
+
+![screenshot](https://raw.githubusercontent.com/FrankPfattheicher/GitState/master/Win10.png)
+
+For more information see [project page on GitHub](https://github.com/FrankPfattheicher/GitState).
+
+
