@@ -19,6 +19,28 @@ implemented. This can include current executing assembly.
 
 A typical [ChromelyController](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ChromelyController.cs) implementation will be like: **** Remember the [ControllerProperty](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ControllerPropertyAttribute.cs) so the [assembly scanner](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/RouteScanner.cs) can discover it.
 
+In Program.cs, register custom schemes:
+````csharp
+var config = ChromelyConfiguration()
+              .Create()
+              ....
+             .UseDefaultHttpSchemeHandler("http", "chromely.com")
+              .....
+````
+
+Or
+
+````csharp
+var config = ChromelyConfiguration()
+              .Create()
+              ....
+             .RegisterSchemeHandler("http", "chromely.com", new CefSharpHttpSchemeHandlerFactory())
+             .RegisterSchemeHandler("http", "chromely2.com", new CustomSchemeHandlerFactory())
+              .....
+````
+
+In Controller:
+
 ````csharp
 [ControllerProperty(Name = "DemoController", Route = "democontroller")]
 public class DemoController : ChromelyController
