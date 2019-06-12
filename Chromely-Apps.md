@@ -1,3 +1,6 @@
+<p align="center"><img src="https://github.com/chromelyapps/Chromely/blob/master/nugets/chromely_icon_color.png" /></p>
+<h1 align="center">Chromely Apps</h1>
+
 With Chromely you can build Single Page Application (SPA) HTML5 desktop apps with or without Node/npm. Building SPA apps using JavaScript frameworks like Angular, React, Vue or similar is easy. You can use Visual Studio Code or any IDE you are familiar with as long as Chromely knows the entry html file from the compiled/bundled files.
 
 #### Available Frameworks
