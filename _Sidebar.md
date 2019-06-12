@@ -1,7 +1,7 @@
 **Chromely**
 
 * [Getting Started](Getting-Started)
-* [Loading Html](Loading-Html)
+* [Loading HTML](Loading-HTML)
 * [Sub-Process](Sub-Process)
 * [Demos](Demos)
 * [Configuration](Configuration)
