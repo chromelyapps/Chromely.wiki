@@ -38,7 +38,6 @@ Each has its own advantages and disadvantages. Chromely leans towards the CefGlu
 | Package | Version | Install |
 |---|---|---|
 | Chromely.Core | ![Nuget](https://img.shields.io/nuget/v/Chromely.Core.svg) | `nuget install Chromely.Core` |
-| Chromely.Dialogs | ![Nuget](https://img.shields.io/nuget/v/Chromely.Dialogs.svg) | `nuget install Chromely.Dialogs` |
 | Chromely.CefSharp.Winapi | ![Nuget](https://img.shields.io/nuget/v/Chromely.CefSharp.Winapi.svg) | `nuget install Chromely.CefSharp.Winapi`|
 | Chromely.CefGlue.Winapi | ![Nuget](https://img.shields.io/nuget/v/Chromely.CefGlue.Winapi.svg) | `nuget install Chromely.CefGlue.Winapi` |
 | Chromely.CefGlue.Gtk | ![Nuget](https://img.shields.io/nuget/v/Chromely.CefGlue.Gtk.svg) | `nuget install Chromely.CefGlue.Gtk` |
