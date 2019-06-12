@@ -103,7 +103,7 @@ An overview of the different Chromely packages.
 | :--- | :--- | :--- |
 | Chromely.Core | .NET Standard | The core library required to build either a Chromely CefSharp or Chromely CefGlue apps. |
 | Chromely.CefGlue | .NET Standard | Chromely CefGlue implementation library - this is in .NET Standard as it can be used in both .NET (Win) and .NET Core (Win, Linux). Dependency for Chromely.CefGlue.Winapi and Chromely.CefGlue.Gtk |
+| Chromely.CefSharp.Winapi | .NET Framework | Chromely CefSharp implementation is only for .NET Framwork |
 | Chromely.CefGlue.Winapi | .NET Standard | Chromely CefGlue implementation library - this is in .NET Standard as it can also be used for .NET Core. Used only on Windows |
 | Chromely.CefGlue.Gtk | .NET Standard | Chromely CefGlue implementation library - this is in .NET Standard as it can be used in both .NET (Win) and .NET Core (Win, Linux) |
 | Chromely.Unofficial.CefGlue.NetStd | .NET Standard | *** Unofficial port of Xilium.CefGlue. Available on [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/), [Github Repo](https://github.com/chromelyapps/CefGlue.NetStandard). |
-| Chromely.CefSharp.Winapi | .NET Framework | Chromely CefSharp implementation is only for .NET Framwork |
