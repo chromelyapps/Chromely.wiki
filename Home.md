@@ -19,6 +19,9 @@ With Chromely you can build Single Page Application (SPA) HTML5 desktop apps wit
 * [CefSharp Angular](Chromely-Angular-CefSharp)
 * [CefGlue Angular](Chromely-Angular-CefGlue)
 * [CefSharp React](Chromely-React-CefSharp)
-* [CefGlue React](Chromely-React-CefGlue)
 * [CefSharp Vue](Chromely-Vue-CefSharp)
-* [CefGlue Vue](Chromely-Vue-CefGlue)
+
+In development:
+* CefGlue Vue
+* CefGlue React
+
