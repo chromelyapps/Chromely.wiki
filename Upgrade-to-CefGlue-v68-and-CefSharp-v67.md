@@ -1,5 +1,7 @@
 # Please Note!
 
+*** **_For note on more recent versions please see [Upgrade to CefGlue v70 and CefSharp v71](https://github.com/chromelyapps/Chromely/wiki/Upgrade-to-CefGlue-v70-and-CefSharp-v71)._**
+
 Prior to upgrade of CefGlue v68 and CefSharp v67, Chromely on Windows uses the "blackbox" approach to Winapi window creation - [see here](https://github.com/prasannavl/WinApi/blob/master/Samples/Sample.SimpleWindow/Program.cs). This approach encapsulates the window creation and details are hidden.
 
 However since upgrading to CefGlue v68 and the removal of SingleProcess option see [1](https://gitlab.com/xiliumhq/chromiumembedded/cefglue/commit/97b0553e9e13af4a95921413a19b7fa42fb00a35) and [2](https://magpcss.org/ceforum/viewtopic.php?f=6&t=16162#p39038), the "blackbox" approach creates a separate window besides the main window. Looks like the MultiProcess option is not in sync with the "blackbox" approach. As a result, Chromely Winapi will now use the Win32 approach windows creation [see here](https://github.com/prasannavl/WinApi/blob/master/Samples/Sample.Win32/Program.cs). This way there is a better control on when the browser and actual window are created.
