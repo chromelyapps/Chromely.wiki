@@ -2,6 +2,7 @@
 - [Basic Usage](#basic-usage)
 - [How to set new IOC Container](#how-to-set-new-ioc-container)
 - [How to set new logger (or use default)](#how-to-set-new-logger-or-use-default)
+- [How to set Window Flags and Custom Window Creation Styles](https://github.com/chromelyapps/Chromely/wiki/Window-Flags-and-Custom-Window-Creation-Styles)
 - [How to add additional CEF3 command line arguments](#how-to-add-additional-cef3-command-line-arguments)
 - [How to add custom settings](#how-to-add-custom-settings)
 - [How to add custom handlers](#how-to-add-custom-handlers)
@@ -54,7 +55,7 @@ Sample [Configuration](https://github.com/mattkol/Chromely/blob/master/src/Demos
 ChromelyConfiguration config = ChromelyConfiguration
                               .Create()
                               .WithAppArgs(args)
-                              .WithHostSize(1200, 900)
+                              .WithHostBounds(1200, 900)
                               .WithLogFile("logs\\chromely.cef_new.log")
                               .WithStartUrl(startUrl)
                               .WithLogSeverity(LogSeverity.Info)
