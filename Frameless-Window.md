@@ -29,11 +29,11 @@ Frameless Options
 
 | Property  | Description | Comment |
 | ------------- | ------------- |------------- |
-| Height  | Height of the drag region  | Normal height is 28 device units (pixels) common for windows. This is the default  |
-| NoDragWidth | No drag width of the drag window (right-side buttons).  | The region for Windows buttons - Minimize, Maximize, Restore, Close |
-| WhiteStripeHeight |  White stripe height stripping due to WS_SIZEBOX option | https://stackoverflow.com/questions/39731497/create-window-without-titlebar-with-resizable-border-and-without-bogus-6px-whit |
-| IsDraggable | Sets true of false for dragging |  |
-| IsResizable | Sets true of false for resizing  |  |
+| Height  | Height of the drag region  | Normal height is 28 device units (pixels) common for windows. This is the default.  |
+| NoDragWidth | No drag width of the drag window (right-side buttons).  | The region for Windows buttons - Minimize, Maximize, Restore, Close  Default width is 140px.|
+| WhiteStripeHeight |  White stripe height stripping due to WS_SIZEBOX option | https://stackoverflow.com/questions/39731497/create-window-without-titlebar-with-resizable-border-and-without-bogus-6px-whit Default height is 8px. |
+| IsDraggable | Sets true of false for dragging | Default is true. |
+| IsResizable | Sets true of false for resizing  | Default is true.  |
 
 
 Draggable Region 
