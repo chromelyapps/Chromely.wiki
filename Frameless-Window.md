@@ -40,6 +40,12 @@ Draggable Region
 ---
 ![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/drag_region.png)
 
+Limitations
+---
+- Window is not resizable at the top border.
+- Only supported in Windows 10.  Developers can try it on Windows 7 and below and share their findings.
+
+
 Sample Windows 10 Titlebar Style
 ---
 A demo of Windows 10 frameless titlebar style can be found at [Frameless Windows Demo](https://github.com/chromelyapps/demo-projects/tree/master/regular-chromely/frameless_draggable_command). 
