@@ -17,7 +17,7 @@ The default ContextMenu handler lets you launch the DevTool if you are in debug 
 ChromelyConfiguration config = ChromelyConfiguration
                               .Create()
                               .WithDebuggingMode(true)
-                              -----
+                              //...
 CefGlueSchemeHandlerFactory());
 ````
 <a name="registerHandler"/>
@@ -35,9 +35,9 @@ To register a new ContextMenu handler you do the following:
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration
                               .Create()
-                              .....
+                              //...
                              .RegisterCustomHandler(CefHandlerKey.ContextMenuHandler, typeof(CustomContextMenuHandler));
-                              ....
+                              //...
 ````
 
 <a name="screenshots"/>
