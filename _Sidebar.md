@@ -1,4 +1,5 @@
 **Chromely**
+* [Introduction](Wiki)
 
 Getting Started
 * [Installation](Installation)
