@@ -1,5 +1,5 @@
 **Chromely**
-* [Home](Home)
+* [Wiki Home](Home)
 
 Getting Started
 * [Installation](Installation)
