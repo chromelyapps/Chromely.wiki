@@ -1,11 +1,18 @@
 **Chromely**
 
-* [Getting Started](Getting-Started)
+Getting Started
+* [Installation](Installation)
 * [Loading HTML](Loading-HTML)
-* [Sub-Process](Sub-Process)
-* [Frameless Window](Frameless-Window)
+* [DevTool](DevTool)
 * [Demos](Demos)
+
+The Basics
 * [Configuration](Configuration)
+* [Frameless Window](Frameless-Window)
+* [JavaScript Execution](https://github.com/chromelyapps/Chromely/wiki/JavaScript-Execution)
+
+Digging Deeper
+* [Sub-Process](Sub-Process)
 * [Features](Features)
 * [Infrastructure](Infrastructure)
 * [Restful Resources](Restful-Resources)
@@ -15,9 +22,7 @@
 * [Expose .NET class to JavaScript](Expose-.NET-class-to-JavaScript)
 * [Generic Message Routing](Generic-Message-Routing)
 * [Real-time with Websocket](Real-time-with-Websocket)
-* [JavaScript Execution](https://github.com/chromelyapps/Chromely/wiki/JavaScript-Execution)
 * [External Url Registration](External-Url-Registration)
-* [DevTool](DevTool)
 
 **Angular - React - Vue**
 
