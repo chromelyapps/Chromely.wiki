@@ -1,5 +1,5 @@
 **Chromely**
-* [Introduction](https://github.com/chromelyapps/Chromely/wiki)
+* [Home](Home)
 
 Getting Started
 * [Installation](Installation)
