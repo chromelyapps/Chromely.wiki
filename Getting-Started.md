@@ -1,1 +1,1 @@
-This page has been moved [Installation](Installation)
+This page has been moved to > [Installation](Installation)
