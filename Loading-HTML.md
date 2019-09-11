@@ -1,11 +1,11 @@
 - [A real website URL](#websiteUrl)
+- [JavaScript Framework](#jsframework)
 - [Local Resource Loading](#local)
 	- [Setting up the ResourceSchemeHandler](#localResource)
 	- [Setting up the HttpSchemeHandler](#localHttp)
 - [File Protocol](#file)
 	- [Setting up the ResourceSchemeHandler](#fileResource)
 	- [Setting up the HttpSchemeHandler](#fileHttp)
-
 
 *In the following code snippets, the HTML file is stored under `app/chromely.html`. It's not required to be under `app/`. Feel free to create your file structure as you see fit, this is just an example.*
 
@@ -26,6 +26,10 @@ class Program
   }
 }
 ````
+<a name="jsframework"/>
+
+## JavaScript Framework
+For more information please visit [Chromely Apps](Chromely-Apps). 
 
 <a name="local"/>
 
