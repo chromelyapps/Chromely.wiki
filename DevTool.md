@@ -1,8 +1,17 @@
+- [Launching the DevTool](#launch)
+- [Setting debug mode](#setupDebugMode)
+- [Registering a new handler](#registerHandler)
+- [Screenshots](#screenshots)
+
+<a name="launch"/>
+
 ## Launching the DevTool
 
 The default ContextMenu handler lets you launch the DevTool if you are in debug mode. However this is customizable. You can either permanently set the mode to debug or register a new context menu handler.
 
-### Setting debug mode
+<a name="setupDebugMode"/>
+
+## Setting debug mode
 
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration
@@ -11,8 +20,9 @@ ChromelyConfiguration config = ChromelyConfiguration
                               -----
 CefGlueSchemeHandlerFactory());
 ````
+<a name="registerHandler"/>
 
-### Registering a new handler
+## Registering a new handler
 
 Both CefSharp and CefGlue come with few default handlers like [CefSharpContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefSharp.Winapi/Browser/Handlers/CefSharpContextMenuHandler.cs) for CefSharp, [CefGlueContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue/Browser/Handlers/CefGlueContextMenuHandler.cs) for CefGllue. These handlers can be replaced with custom handlers and new one can be added. This is done via registering custom handling using RegisterCustomHandler.
 
@@ -30,7 +40,9 @@ ChromelyConfiguration config = ChromelyConfiguration
                               ....
 ````
 
-### A typical DevTool view
+<a name="screenshots"/>
+
+## Screenshots
 
 ![image](https://user-images.githubusercontent.com/18384207/48522205-629e7100-e83d-11e8-8946-edf3307a314b.png)
 
