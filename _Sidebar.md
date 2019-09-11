@@ -14,7 +14,6 @@ The Basics
 
 Digging Deeper
 * [Sub-Process](Sub-Process)
-* [Features](Features)
 * [Infrastructure](Infrastructure)
 * [Restful Resources](Restful-Resources)
 * [Register Resource Assemblies](Register-Resource-Assemblies)
