@@ -1,9 +1,10 @@
 **Chromely**
-Getting Started
-* [Installation](Installation)
-* [Loading HTML](Loading-HTML)
-* [DevTool](DevTool)
-* [Demos](Demos)
+
+* Getting Started
+  * [Installation](Installation)
+  * [Loading HTML](Loading-HTML)
+  * [DevTool](DevTool)
+  * [Demos](Demos)
 
 The Basics
 * [Configuration](Configuration)
