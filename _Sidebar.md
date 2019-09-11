@@ -1,5 +1,4 @@
 **Chromely**
-
 Getting Started
 * [Installation](Installation)
 * [Loading HTML](Loading-HTML)
