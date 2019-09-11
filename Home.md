@@ -7,7 +7,7 @@ Chromely is a .NET/.NET Core HTML5 Chromium desktop framework. It is focused on 
 
 
 
-* [Getting Started](Getting-Started)
+* [Installation](Installation)
 * [Loading Html](Loading-Html)
 * [Demos](Demos)
 * [Features](Features)
