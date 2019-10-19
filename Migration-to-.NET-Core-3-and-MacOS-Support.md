@@ -19,7 +19,7 @@ Below are 3 main areas of focus. For comments, feedbacks please use issue # or [
 
 ### Planned Projects Structure
 
-All projects will .NET Standard
+All projects will be .NET Standard 2.0
 
 - Chromely.Core - no dependencies.
 - Chromely.CefGlue - depends on Chromely.Core and embeds CefGlue source code and CefGlue default handlers.
@@ -46,4 +46,10 @@ All projects will .NET Standard
 <a name="nicetohave"/>
 
 ### Nice To Have
+- TODO
 
+#### MacOS Screenshots
+![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac1.PNG)
+![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac2.PNG)
+![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac3.PNG)
+![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac4.PNG)
