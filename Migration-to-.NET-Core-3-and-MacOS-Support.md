@@ -1,8 +1,8 @@
 # Migration to .NET Core 3 and MacOS Support
 
-[.NET Core 3 is here!](https://devblogs.microsoft.com/dotnet/announcing-net-core-3-0/) and we will be migrating Chromely to .NET Core 3. 
+[.NET Core 3 is here!](https://devblogs.microsoft.com/dotnet/announcing-net-core-3-0/) and we will be migrating Chromely to support .NET Core 3. 
 
-It is also time to re-evaluate Chromely - see areas of improvements, deprecation, discontinuation. The plan here is to make Chromely a lot thinner, leaner and fully cross-platform - natively, seamlessly supporting **Windows**, **Linux** and **MacOS**.
+It is also time to re-evaluate Chromely - see areas of improvements, deprecation, discontinuation. The plan here is to make Chromely leaner and fully cross-platform - natively supporting **Windows**, **Linux** and **MacOS**.
 
 The source code for the migration temporary location will be [src_netcore3](https://github.com/chromelyapps/Chromely/tree/master/src_netcore3).
 
@@ -14,6 +14,7 @@ Below are 3 main areas of focus. For comments, feedbacks please use issue # or [
 - [Planned New Features](#features)
 - [Deprecation & Discontinued](#discontinued)
 - [Nice To Have](#nicetohave)
+- [Running the Demos](#demos)
 
 <a name="projects"/>
 
@@ -33,6 +34,7 @@ All projects will be .NET Standard 2.0
 - MacOS support using native Cocoa API
 - Full IOC - implementing - PR - https://github.com/chromelyapps/Chromely/pull/106
 - MVC- styled controller actions as discussed in https://github.com/chromelyapps/Chromely/issues/91
+- [LitJson](https://github.com/LitJSON/litjson) will be replaced by [System.Text.Json](https://www.nuget.org/packages/System.Text.Json/).
 
 <a name="discontinued"/>
 
@@ -40,13 +42,32 @@ All projects will be .NET Standard 2.0
 
 - Winapi will be removed for .NET Core 3. Win32 pinvoke functionalities will be sourced in [pinvoke.net](https://www.pinvoke.net/), [shintadono's Win32](https://github.com/shintadono/Win32) and other MIT licensed projects.
 - CefSharp will no longer be supported.
-- Default Sup-process will be removed for Windows. Sub-process is configurable and developers who need can include it in configuration.  
-- Real-time with Websocket server.
+- Default Sup-process will be removed for Windows. Sub-process is configurable and developers who it need can include it in configuration.  
+- Real-time with Websocket server will be removed.
 
 <a name="nicetohave"/>
 
 ### Nice To Have
 - TODO
+
+<a name="demos"/>
+
+### Running the Demos
+````csharp
+class Program
+{
+   [STAThread]
+   static void Main(string[] args)
+   {
+       AppBuilder
+       .Create()
+       .UseApp<DemoChromelyApp>()
+       .Build()
+       .Run(args);
+    }
+}
+````
+
 
 #### MacOS Screenshots
 ![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac1.PNG)
