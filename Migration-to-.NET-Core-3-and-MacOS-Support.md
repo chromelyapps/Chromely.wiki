@@ -53,6 +53,8 @@ All projects will be .NET Standard 2.0
 <a name="demos"/>
 
 ### Running the Demos
+Same for all platforms - Windows, Linux and MacOS
+
 ````csharp
 class Program
 {
