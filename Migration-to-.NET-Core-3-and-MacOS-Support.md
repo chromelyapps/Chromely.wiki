@@ -8,7 +8,7 @@ The source code for the migration temporary location will be [src_netcore3](http
 
 This page will be continually updated based on feedbacks.
 
-Below are 3 main areas of focus. For comments, feedbacks please use issue # or [gitter](https://gitter.im/chromely_/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+Below are 3 main areas of focus. For comments, feedbacks please use [issue #135](https://github.com/chromelyapps/Chromely/issues/135) or [gitter](https://gitter.im/chromely_/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 - [Planned Projects Structure](#projects)
 - [Planned New Features](#features)
