@@ -42,7 +42,7 @@ All projects will be .NET Standard 2.0
 
 - Winapi will be removed for .NET Core 3. Win32 pinvoke functionalities will be sourced in [pinvoke.net](https://www.pinvoke.net/), [shintadono's Win32](https://github.com/shintadono/Win32) and other MIT licensed projects.
 - CefSharp will no longer be supported.
-- Default Sup-process will be removed for Windows. Sub-process is configurable and developers who it need can include it in configuration.  
+- Default Sup-process will be removed for Windows. Sub-process is configurable and developers who need it can include sub-process fullpath in configuration.  
 - Real-time with Websocket server will be removed.
 
 <a name="nicetohave"/>
@@ -69,7 +69,11 @@ class Program
     }
 }
 ````
-
+See - [CrossDemo](https://github.com/chromelyapps/Chromely/tree/master/src_netcore3/Demos/CrossPlatDemo) for more info.
+Tested on:
+- Windows - Windows 10
+- Linux - Ubuntu 18.04.3 (LTS) x64
+- MacOS - macOS Mojave	10.14.6
 
 #### MacOS Screenshots
 ![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac1.PNG)
