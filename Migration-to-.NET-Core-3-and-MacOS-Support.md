@@ -78,7 +78,4 @@ Tested on:
 - MacOS - macOS Mojave	10.14.6
 
 #### MacOS Screenshots
-![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac1.PNG)
-![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac2.PNG)
-![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac3.PNG)
-![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac4.PNG)
+![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/netcore3/mac/mac_screens.gif)
