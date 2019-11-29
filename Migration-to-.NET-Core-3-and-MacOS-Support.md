@@ -4,8 +4,6 @@
 
 It is also time to re-evaluate Chromely - see areas of improvements, deprecation, discontinuation. The plan here is to make Chromely leaner and fully cross-platform - natively supporting **Windows**, **Linux** and **MacOS**.
 
-The source code for the migration temporary location will be [src_netcore3](https://github.com/chromelyapps/Chromely/tree/master/src_netcore3).
-
 This page will be continually updated based on feedbacks.
 
 Below are main areas of focus. For comments, feedbacks please use [issue #135](https://github.com/chromelyapps/Chromely/issues/135) or [gitter](https://gitter.im/chromely_/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
