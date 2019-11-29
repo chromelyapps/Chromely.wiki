@@ -2,4 +2,4 @@
 * [Wiki Home](Home)
 
 Getting Started
-* [Create new Project](Create-new-Project-from-Scratch)
+* [Create new Project](create-new-project-from-scratch)
