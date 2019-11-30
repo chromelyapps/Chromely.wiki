@@ -15,7 +15,7 @@
 * With Chromely you can create x64 applications. You can try building x86 applications but that is not supported.
 * While this article doesn't cover .NET Framework development, the project setup is fairly the same.
 
-**If don't want to build from scratch, you can also [Create a Project from Templates](https://github.com/chromelyapps/Chromely/wiki/create-new-project-from-templates).**
+**If you don't want to build from scratch, you can also [Create a Project from Templates](https://github.com/chromelyapps/Chromely/wiki/create-new-project-from-templates).**
 
 
 <a name="createBlankProject">
