@@ -33,8 +33,8 @@ All projects will be .NET Standard 2.0
 - Full IOC - implementing - PR - https://github.com/chromelyapps/Chromely/pull/106
 - MVC- styled controller actions as discussed in https://github.com/chromelyapps/Chromely/issues/91
 - [LitJson](https://github.com/LitJSON/litjson) will be replaced by [System.Text.Json](https://www.nuget.org/packages/System.Text.Json/).
-- Optional configuration file - [chromelyconfig.json](https://github.com/chromelyapps/Chromely/blob/master/src_netcore3/Demos/CrossPlatDemo/chromelyconfig.json)
-- Storable App/User settings  - [IChromelyAppSettings](https://github.com/chromelyapps/Chromely/blob/master/src_netcore3/Chromely.Core/IChromelyAppSettings.cs).
+- Optional configuration file - [chromelyconfig.json](https://github.com/chromelyapps/demo-projects/blob/master/regular-chromely/CrossPlatDemo/chromelyconfig.json)
+- Storable App/User settings  - [IChromelyAppSettings](https://github.com/chromelyapps/Chromely/blob/master/src/Chromely.Core/IChromelyAppSettings.cs).
 
 <a name="discontinued"/>
 
@@ -69,7 +69,7 @@ class Program
     }
 }
 ````
-See - [CrossDemo](https://github.com/chromelyapps/Chromely/tree/master/src_netcore3/Demos/CrossPlatDemo) for more info.
+See - [CrossDemo](https://github.com/chromelyapps/demo-projects/tree/master/regular-chromely/CrossPlatDemo) for more info.
 Tested on:
 - Windows - Windows 10
 - Linux - Ubuntu 18.04.3 (LTS) x64
