@@ -16,7 +16,7 @@
 ## Install project templates 
 Download the [Chromely Project Templates](https://github.com/chromelyapps/Chromely/raw/master/Chromely%20Project%20Templates.vsix) and install the extension.
 
-After installation you are ready to start development.
+After installation you are ready to start development. (see important note below)
 
 ![](assets/images/vs2019-chromely-templates.png)
 
