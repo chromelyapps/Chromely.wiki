@@ -78,7 +78,7 @@ Make sure that the **chromely.html** file has **Copy to Output Directory** set t
 2. Next open Program.cs, and replace the default code with the snippet below.
 
 ````csharp
-using System;
+using Chromely.Core;
 
 namespace My_Chromely_App
 {
