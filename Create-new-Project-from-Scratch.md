@@ -44,7 +44,7 @@ To make sure that Visual Studio builds the application for 64-bit, we will need 
 
 | Package | Version | Package Manager | .NET CLI
 |---|---|---|---|
-| Chromely | ![Nuget](https://img.shields.io/nuget/v/Chromely.svg) | `Install-Package Chromely.Core -Version 5.0.0-pre01` | `dotnet add package Chromely.Core --version 5.0.0-pre01` |
+| Chromely | ![Nuget](https://img.shields.io/nuget/v/Chromely.svg) | `Install-Package Chromely -Version 5.0.77-pre01` | `dotnet add package Chromely --version 5.0.77-pre01` |
 >Or install through the NuGet Package Manager GUI
 
 <a name="setupProjectFiles">
