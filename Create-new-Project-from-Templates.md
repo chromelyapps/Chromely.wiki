@@ -21,6 +21,6 @@ After installation you are ready to start development. (see important note below
 ![](assets/images/vs2019-chromely-templates.png)
 
 
-> Please note that after creating a new project, you will still need to set the **Configuration Mananger** to x64.
+> Please note that after creating a new project, you will still need to [set the **Configuration Mananger** to x64](https://github.com/chromelyapps/Chromely/wiki/create-new-project-from-scratch#configurationMananger).
 >
 > ![](assets/images/project-set-configuration-mananger.png)
