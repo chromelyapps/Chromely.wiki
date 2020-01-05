@@ -6,6 +6,7 @@ Chromely is a lightweight alternative to <a href="https://github.com/ElectronNET
 Chromely is a .NET/.NET Core HTML5 Chromium desktop framework. It is focused on building apps based on [Xilium.CefGlue](https://bitbucket.org/xilium/xilium.cefglue/wiki/Home) implementations of  embedded Chromium ([CEF](https://bitbucket.org/chromiumembedded/cef)) **without WinForms or WPF**. Chromely uses Windows and Linux native GUI API as "thin" chromium hosts. It can be extended to use WinForms or WPF. 
 
 * [Create new Project](create-new-project-from-scratch)
+* [Configuration](configuration)
 * ...
 
 
