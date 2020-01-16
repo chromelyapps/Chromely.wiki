@@ -71,8 +71,8 @@ class Program
 ````
 See - [CrossDemo](https://github.com/chromelyapps/demo-projects/tree/master/regular-chromely/CrossPlatDemo) for more info.
 Tested on:
-- Windows - Windows 10
-- Linux - Ubuntu 18.04.3 (LTS) x64
+- Windows - Windows 10  (x64)
+- Linux - Lint Mint Xfce (Ubuntu 18.04.3 LTS), Linux Mint 19.3 Tricia,  Ubuntu 19.10 (x64)
 - MacOS - macOS Mojave	10.14.6
 
 #### MacOS Screenshots
