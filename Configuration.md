@@ -1,11 +1,69 @@
 
+- [No Configuration](#noConfiguration)
+- [Using a config file](#configFile)
 - [Overwriting the Default Configuration](#overwritingDefaultConfiguration)
 - [Implementing a custom Configuration class](#implementingCustomConfigurationClass)
 
 ***
 
-The Chromely configuration is equivalent to Desktop App.config or Web project Web.config/appsettings.config. By default Chromely comes with its own configuration. Which can be completely altered or overridden depending on your needs and preferences.
+ By default Chromely comes with its own default configuration. Which can be completely altered or overridden depending on your needs and preferences. There are a few ways how you can configure Chromely.
 
+<a name="noConfiguration">
+
+## No Configuration
+
+ The [default values](https://github.com/chromelyapps/Chromely/blob/master/src/Chromely.Core/Configuration/DefaultConfiguration.cs#L64) will be used.
+
+
+<a name="configFile">
+
+## Using a config file
+
+Chromely checks the application folder for a `chromelyconfig.config` file. It's parsed using the [ConfigurationHandler](https://github.com/chromelyapps/Chromely/blob/master/src/Chromely.Core/Configuration/ConfigurationHandler.cs#L19).
+
+The Chromely config is equivalent to Desktop App.config or Web project Web.config/appsettings.config.
+
+````json
+{
+  "appName": "chromely_demo",
+  "startUrl": {
+    "url": "local://app/chromely.html",
+    "loadType": "localResource"
+  },
+  "loadCefBinariesIfNotFound": true,
+  "silentCefBinariesLoading": false,
+  "windowLeft": 0,
+  "windowTop": 0,
+  "windowWidth": 1200,
+  "windowHeight": 900,
+  "windowNoResize": false,
+  "windowNoMinMaxBoxes": false,
+  "windowFrameless": false,
+  "windowCenterScreen": true,
+  "windowKioskMode": false,
+  "windowState": "normal",
+  "windowTitle": "chromely",
+  "windowIconFile": "chromely.ico",
+  "debuggingMode": true,
+  "windowCustomCreation": {
+    "windowStyles": 0,
+    "windowExStyles": 0,
+    "useCustomtyle": false
+  },
+  "urlSchemes": [
+    {
+      "name": "default-resource",
+      "baseUrl": "",
+      "scheme": "local",
+      "host": "",
+      "urlSchemeType": "resource",
+      "baseUrlStrict": false
+    },
+    ...
+}
+````
+
+A complete example of the [chromelyconfig.json](https://github.com/chromelyapps/demo-projects/blob/master/regular-chromely/CrossPlatDemo/chromelyconfig.json) file.
 
 <a name="overwritingDefaultConfiguration">
 
