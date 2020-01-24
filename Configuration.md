@@ -12,14 +12,14 @@
 
 ## No Configuration
 
- The [default values](https://github.com/chromelyapps/Chromely/blob/master/src/Chromely.Core/Configuration/DefaultConfiguration.cs#L64) will be used.
+ The [default values](https://github.com/chromelyapps/Chromely/blob/master/src/Chromely.Core/Configuration/DefaultConfiguration.cs) will be used.
 
 
 <a name="configFile">
 
 ## Using a config file
 
-Chromely checks the application folder for a `chromelyconfig.config` file. It's parsed using the [ConfigurationHandler](https://github.com/chromelyapps/Chromely/blob/master/src/Chromely.Core/Configuration/ConfigurationHandler.cs#L19).
+Chromely checks the application folder for a `chromelyconfig.config` file. It's parsed using the [ConfigurationHandler](https://github.com/chromelyapps/Chromely/blob/master/src/Chromely.Core/Configuration/ConfigurationHandler.cs).
 
 The Chromely config is equivalent to Desktop App.config or Web project Web.config/appsettings.config.
 
