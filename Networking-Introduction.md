@@ -25,7 +25,7 @@ The configuration of an IPC workflow involves:
 - An action is the normal way to do IPC. There is a request and a response.
 - Commands are fire-and-forget requests. As you might already have guessed, no response is returned.
 
-More information on how to [implement Command methodes](networking-command-routes).
+More information on how to [implement Command methodes](command-routes).
 
 
 ##  1.  Create a Controller class

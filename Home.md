@@ -23,6 +23,6 @@ Resources
 
 Debugging
 * [Enabling DevTools](debugging-devtools)
-* [Logging](debugging-logging)
+* [Logging](logging)
 
 Looking for the old documention? View the [Legacy Wiki](https://github.com/chromelyapps/Chromely.Legacy/wiki).

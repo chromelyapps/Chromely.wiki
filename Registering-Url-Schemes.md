@@ -21,7 +21,7 @@ A resource url scheme is needed to register a custom resource handler. For detai
 A custom url scheme is needed to register a custom http scheme handler. For details please see [Registering Custom Scheme Handlers](https://github.com/chromelyapps/Chromely/wiki/registering-custom-scheme-handlers).
 
 ### Command Url Scheme
-A command url scheme is needed to register command routes. A command is a fire-and-forget event trigger. It is different from an action route because no response/data is returned. For details please see [Command Routes](https://github.com/chromelyapps/Chromely/wiki/networking-command-routes).
+A command url scheme is needed to register command routes. A command is a fire-and-forget event trigger. It is different from an action route because no response/data is returned. For details please see [Command Routes](https://github.com/chromelyapps/Chromely/wiki/command-routes).
 
 ### External Url Scheme
 An external url scheme is needed to register external urls. When an external url is triggered, it is opened in the default OS browser.
