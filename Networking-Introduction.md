@@ -100,7 +100,7 @@ config.ControllerAssemblies.RegisterServiceAssembly("Chromely.External.Controlle
 - Register the Controller class via the Container:
 
 ````csharp
-public class DemoChromelyApp : BasicChromelyApp
+public class DemoChromelyApp : ChromelyBasicApp
 {
     public override void Configure(IChromelyContainer container)
     {
