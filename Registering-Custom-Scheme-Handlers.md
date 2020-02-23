@@ -84,7 +84,7 @@ public class CustomHttpSchemeHandlerFactory : CefSchemeHandlerFactory
 
 - Finally register the handler factory:
 ````csharp
-public class DemoChromelyApp : BasicChromelyApp
+public class DemoChromelyApp : ChromelyBasicApp
 {
     public override void Configure(IChromelyContainer container)
     {
