@@ -82,7 +82,7 @@ public class CustomResourceSchemeHandlerFactory : CefSchemeHandlerFactory
 Handler factory registration:
 
 ````csharp
-public class DemoChromelyApp : BasicChromelyApp
+public class DemoChromelyApp : ChromelyBasicApp
 {
     public override void Configure(IChromelyContainer container)
     {
