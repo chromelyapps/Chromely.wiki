@@ -13,7 +13,7 @@ Getting Started
 
 Networking
 * [Introduction](networking-introduction)
-* [Command Routes](networking-command-routes)
+* [Command Routes](command-routes)
 * [Registering Custom Scheme Handlers](registering-custom-scheme-handlers)
 * [Registering Url Schemes](registering-url-schemes)
 
@@ -22,7 +22,7 @@ Resources
 * [Custom CEF Binaries](custom-cef-binaries)
 
 Debugging
-* [Enabling DevTools](debugging-devtools)
+* [Enabling DevTools](enabling-devtools)
 * [Logging](logging)
 
 Looking for the old documention? View the [Legacy Wiki](https://github.com/chromelyapps/Chromely.Legacy/wiki).
