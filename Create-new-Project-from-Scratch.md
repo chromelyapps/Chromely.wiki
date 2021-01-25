@@ -44,7 +44,7 @@ To make sure that Visual Studio builds the application for 64-bit, we will need 
 
 | Package | Version | Package Manager | .NET CLI
 |---|---|---|---|
-| Chromely | ![Nuget](https://img.shields.io/nuget/v/Chromely.svg) | `Install-Package Chromely -Version 5.0.77` | `dotnet add package Chromely --version 5.0.77` |
+| Chromely | ![Nuget](https://img.shields.io/nuget/v/Chromely.svg) | `Install-Package Chromely -Version 5.1.86` | `dotnet add package Chromely --version 5.1.86` |
 >Or install through the NuGet Package Manager GUI
 
 <a name="setupProjectFiles">
@@ -52,11 +52,11 @@ To make sure that Visual Studio builds the application for 64-bit, we will need 
 ## Setting up Required Project files
 
     app/
-        chromely.html
+    index.html
     DemoChromelyApp.cs
     Program.cs
 
-1. Create a folder called **app** and in it a html file **chromely.html** 
+1. Create a folder called **app** and in it a html file **index.html** 
 
 ````html
 <!DOCTYPE html>
@@ -72,7 +72,7 @@ To make sure that Visual Studio builds the application for 64-bit, we will need 
 
 </html>
 ````
-Make sure that the **chromely.html** file has **Copy to Output Directory** set to **Copy Always**. You can check this through the file's **Properties Window** (Right-click on the file and choose **Properties**).
+Make sure that the **index.html** file has **Copy to Output Directory** set to **Copy Always**. You can check this through the file's **Properties Window** (Right-click on the file and choose **Properties**).
 
 
 2. Next open Program.cs, and replace the default code with the snippet below.
@@ -107,10 +107,10 @@ namespace My_Chromely_App
 {
     class DemoChromelyApp : ChromelyBasicApp
     {
-        public override void Configure(IChromelyContainer container)
+        public override void ConfigureServices(IServiceCollection services)
         {
-            base.Configure(container);
-            // other container configuration can be placed here
+            base.ConfigureServices(container);
+            // other service configuration can be placed here
         }
     }
 }
