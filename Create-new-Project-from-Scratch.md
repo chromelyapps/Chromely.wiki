@@ -109,7 +109,7 @@ namespace My_Chromely_App
     {
         public override void ConfigureServices(IServiceCollection services)
         {
-            base.ConfigureServices(container);
+            base.ConfigureServices(services);
             // other service configuration can be placed here
         }
     }
